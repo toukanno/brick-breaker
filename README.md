@@ -22,3 +22,11 @@
 
 ## 技術スタック
 HTML5 Canvas / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/brick-breaker/
+
+## ライセンス
+
+[MIT License](LICENSE)
